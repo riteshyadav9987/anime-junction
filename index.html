@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anime Junction</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9f9f9;
+    }
+    .navbar-sticky {
+      position: sticky;
+      top: 0;
+      z-index: 1030;
+      background-color: rgba(0, 0, 0, 0.7);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+    }
+    .navbar-nav .nav-link {
+      color: #fff !important;
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+    .navbar-nav .nav-link:hover {
+      color: #00ffd5 !important;
+      transform: scale(1.05);
+    }
+    .navbar-brand {
+      color: #fff !important;
+    }
+    .navbar-brand:hover {
+      color: #00ffd5 !important;
+    }
+    .hero {
+      background: url('/images/AOT1.jpg') center/cover no-repeat;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+      position: relative;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 1;
+    }
+    .hero .container {
+      position: relative;
+      z-index: 2;
+    }
+    .section-title {
+      font-weight: 600;
+      margin: 40px 0 20px;
+    }
+    .card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+    .card img {
+      object-fit: cover;
+      height: 200px;
+    }
+    .blog-img {
+      height: 150px;
+      object-fit: cover;
+    }
+    footer {
+      background-color: #111;
+      color: #ddd;
+      padding: 40px 0;
+    }
+    footer a {
+      color: #aaa;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light navbar-sticky">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Anime Junction</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="#anime">Anime</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#character">Character</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#blog">Blog</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+        <div class="d-flex gap-2">
+          <a href="login.html" class="btn btn-outline-light">Login</a>
+          <a href="register.html" class="btn btn-warning text-dark">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1 class="display-4">Step Into The Anime Universe With Anime Junction</h1>
+      <p class="lead">Explore your favorite anime characters and merch</p>
+      <a href="#" class="btn btn-primary btn-lg mt-3">Discover Now</a>
+    </div>
+  </section>
+
+  <!-- Anime Carousel Slider -->
+<div id="animeCarousel" class="carousel slide my-5" data-bs-ride="carousel">
+  <div class="carousel-inner rounded-4 overflow-hidden shadow">
+    <div class="carousel-item active">
+      <img src="./images/banner-1.JPG" class="d-block w-100" alt="Anime Slide 1" style="height: 400px; object-fit: cover;">
+    </div>
+    <div class="carousel-item">
+      <img src="./images/banner-2.JPG" class="d-block w-100" alt="Anime Slide 2" style="height: 400px; object-fit: cover;">
+    </div>
+    <div class="carousel-item">
+      <img src="./images/banner-3.JPG" class="d-block w-100" alt="Anime Slide 3" style="height: 400px; object-fit: cover;">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#animeCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#animeCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+  <!-- Shop by Anime -->
+  <section class="container py-4" id="anime">
+    <h2 class="section-title text-center">Shop by Anime</h2>
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <div class="card animeshop">
+          <img src="./images/levi.jpg" class="card-img-top" alt="Anime 1">
+          <div class="card-body text-center">
+            <h5 class="card-title">Attack on Titan</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="./images/demon-slayer.jpg" class="card-img-top" alt="Anime 2">
+          <div class="card-body text-center">
+            <h5 class="card-title">Demon Slayer</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <a href="product.html"><img src="/images/jujutsu.webp" class="card-img-top" alt="Anime 3"></a>
+          <div class="card-body text-center">
+            <h5 class="card-title">Jujutsu Kaisen</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- Shop by Character -->
+  <section class="container py-4" id="character">
+    <h2 class="section-title text-center">Shop by Character</h2>
+    <div class="row">
+      <div class="col-6 col-md-3 mb-4 card">
+        <img src='/images/gojo.webp'class="img-fluid rounded" alt="Character 1">
+        <h5 class="card-title text-center">Gojo Sotoru</h5>
+      </div>
+      <div class="col-6 col-md-3 mb-4 card">
+        <img src="/images/luffy2.jpg" class="img-fluid rounded" alt="Character 2">
+        <h5 class="card-title text-center">Monkey D Luffy</h5>
+      </div>
+      <div class="col-6 col-md-3 mb-4 card">
+        <img src="/images/sung.jpg" class="img-fluid rounded" alt="Character 3">
+        <h5 class="card-title text-center">Sung Jinwoo</h5>
+      </div>
+      <div class="col-6 col-md-3 mb-4 card">
+        <img src="images/goku.jpg" class="img-fluid rounded" alt="Character 4">
+        <h5 class="card-title text-center">Goku</h5>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog / News -->
+  <section class="container py-4" id="blog">
+    <h2 class="section-title text-center">Latest News</h2>
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://via.placeholder.com/350x150" class="card-img-top blog-img" alt="Blog 1">
+          <div class="card-body">
+            <h5 class="card-title">Anime Merch Deals This Week</h5>
+            <p class="card-text">Check out the hottest discounts on your favorite merch this week!</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://via.placeholder.com/350x150" class="card-img-top blog-img" alt="Blog 2">
+          <div class="card-body">
+            <h5 class="card-title">Top 10 Anime of 2025</h5>
+            <p class="card-text">Here's our ranked list of the most-watched anime of the year!</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://via.placeholder.com/350x150" class="card-img-top blog-img" alt="Blog 3">
+          <div class="card-body">
+            <h5 class="card-title">How to Start Your Anime Collection</h5>
+            <p class="card-text">Tips and tricks for getting started with anime merchandise.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>Anime Junction</h5>
+          <p>Your one-stop destination for all things anime!</p>
+        </div>
+        <div class="col-md-4">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6>Follow Us</h6>
+          <p>
+            <a href="#">Facebook</a> · 
+            <a href="#">Instagram</a> · 
+            <a href="#">Twitter</a>
+          </p>
+        </div>
+      </div>
+      <hr />
+      <p class="text-center">&copy; 2025 Anime Junction. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
